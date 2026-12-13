@@ -1,0 +1,122 @@
+{
+ "ucus": "10",
+ "pencere": 1080,
+ "m_per_px": [
+  0.29859282252847136,
+  0.22757210564072708
+ ],
+ "sonuc": {
+  "400": {
+   "medyan_inlier": 5.0,
+   "basari": 0.0,
+   "medyan_hata_m": null,
+   "kareler": [
+    {
+     "kare": "10_0001.JPG",
+     "inlier": 5,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0011.JPG",
+     "inlier": 5,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0021.JPG",
+     "inlier": 5,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0031.JPG",
+     "inlier": 4,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0041.JPG",
+     "inlier": 5,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0052.JPG",
+     "inlier": 9,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0062.JPG",
+     "inlier": 5,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0072.JPG",
+     "inlier": 6,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0082.JPG",
+     "inlier": 5,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0092.JPG",
+     "inlier": 6,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0103.JPG",
+     "inlier": 5,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0113.JPG",
+     "inlier": 6,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0123.JPG",
+     "inlier": 0,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0133.JPG",
+     "inlier": 5,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    },
+    {
+     "kare": "10_0144.JPG",
+     "inlier": 5,
+     "hata_m": null,
+     "kuzey_m": null,
+     "dogu_m": null
+    }
+   ]
+  }
+ }
+}
